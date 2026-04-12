@@ -53,12 +53,6 @@ WeatherNow AI is a smart weather forecasting web application that provides real-
 
 ---
 
-## 📸 Screenshots
-
-(Add your project screenshots here)
-
----
-
 ## 📌 Future Improvements
 
 * 📍 Location-based weather detection
